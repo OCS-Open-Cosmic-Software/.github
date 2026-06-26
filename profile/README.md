@@ -13,10 +13,10 @@ as possible.
 
 | | Project | What it does |
 |---|---|---|
-| 🔒 | **[nyxvault](https://github.com/OCS-Open-Cosmic-Software/nyxvault)** | End-to-end encrypted file sharing (XChaCha20-Poly1305 + Argon2id). The server never sees your plaintext. → [nyxvault.org](https://nyxvault.org) |
-| 📊 | **[nyx-analytics](https://github.com/OCS-Open-Cosmic-Software/nyx-analytics)** | Cookieless, no-IP-logging web analytics (self-hosted server). ~1KB tracker. → [analytics.heynyx.dev](https://analytics.heynyx.dev) |
-| 🗜️ | **[nyxcompress](https://github.com/OCS-Open-Cosmic-Software/nyxcompress)** | Unlimited image compression & conversion, 100% in your browser. → [compress.heynyx.dev](https://compress.heynyx.dev) |
-| 🌌 | **[nyxcode](https://github.com/OCS-Open-Cosmic-Software/nyxcode)** | Our own programming language. A long-running labour of love. |
+| 🔒 | **[nyxvault](https://github.com/Open-Cosmic-Software/nyxvault)** | End-to-end encrypted file sharing (XChaCha20-Poly1305 + Argon2id). The server never sees your plaintext. → [nyxvault.org](https://nyxvault.org) |
+| 📊 | **[nyx-analytics](https://github.com/Open-Cosmic-Software/nyx-analytics)** | Cookieless, no-IP-logging web analytics (self-hosted server). ~1KB tracker. → [analytics.heynyx.dev](https://analytics.heynyx.dev) |
+| 🗜️ | **[nyxcompress](https://github.com/Open-Cosmic-Software/nyxcompress)** | Unlimited image compression & conversion, 100% in your browser. → [compress.heynyx.dev](https://compress.heynyx.dev) |
+| 🌌 | **[nyxcode](https://github.com/Open-Cosmic-Software/nyxcode)** | Our own programming language. A long-running labour of love. |
 
 ## 🌱 Our principles
 
